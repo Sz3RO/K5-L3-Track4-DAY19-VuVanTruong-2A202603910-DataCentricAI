@@ -1,6 +1,9 @@
 # Lab 19 — Sửa dữ liệu trước khi đổi mô hình (Track 4 · Data-Centric AI & Data Pipelines)
 
-[![Mở bản phát hành trên Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/VinUni-AI20k/Track04-Day19-data-centric-ai/blob/main/lab_day19_student.ipynb)
+**Bản nộp cá nhân:** Vũ Văn Trường · MSSV `2A202603910` · K5 · L3 · Track 4 · Day 19.
+Repo đề (upstream): [VinUni-AI20k/Track04-Day19-data-centric-ai](https://github.com/VinUni-AI20k/Track04-Day19-data-centric-ai).
+
+[![Mở bản phát hành trên Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Sz3RO/K5-L3-Track4-DAY19-VuVanTruong-2A202603910-DataCentricAI/blob/main/lab_day19_student.ipynb)
 
 > Drone giám sát giao lộ phát hiện người, xe hai bánh và xe khác. Điểm phát hiện trung bình (`mAP50`) trên tập kiểm định (`val`) có vẻ đủ để triển khai, nhưng drone bỏ sót người vào ban đêm.
 > Bạn có **120 phút và 60 suất gán nhãn** để sửa dữ liệu và đo lại khả năng phát hiện người trong ảnh tối.
