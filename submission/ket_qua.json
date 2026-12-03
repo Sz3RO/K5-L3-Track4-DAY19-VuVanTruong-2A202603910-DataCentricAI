@@ -47,7 +47,7 @@
       "lo": "L07",
       "doi_tuong": "lô L07 (33 khung)",
       "truoc": "nhãn thô",
-      "bang_chung": "Bằng chứng bảng dự đoán chưa khớp theo lô: L07 có số dự đoán người chưa khớp lớn nhất trên các phiên tối, ảnh kiểm cho thấy người có thật bị bỏ nhãn; kiem_hinh_hoc không bắt lỗi vì không có hộp. Gán lại cả lô 33 khung thì chỉ còn 27 suất cho pool; tôi cách ly 33 khung trên 2 phiên tối và dồn 60 suất cho pool.",
+      "bang_chung": "Bằng chứng bảng dự đoán chưa khớp theo lô: L07 có 1.212 dự đoán chưa khớp mỗi khung (tính cả ba lớp), cao nhất trong tám lô (các lô khác 0.429–0.821), và là lô duy nhất có phiên tối; ảnh kiểm K0583 cho thấy có người thật không được gán nhãn; kiem_hinh_hoc không bắt lỗi vì không có hộp. Gán lại cả lô 33 khung thì chỉ còn 27 suất cho pool; tôi cách ly 33 khung, chấp nhận mất cả 2 phiên tối của lô, và dồn 60 suất cho pool.",
       "hanh_dong": "cach_ly",
       "kiem_sau": "33 khung ra khỏi train/val"
     },
@@ -74,7 +74,7 @@
     "test_sha": "85e9b4cdf96ce75e9e0e6f5239948e64212eb5ab91a491a5a683ef5fd8235e60",
     "lat_cat": "do_sang < 70 (khung)",
     "lat_cat_sha": "b41f8ed6e047676505f102ab77f1ef795064e696d9df4c35da9b70d5e55d1600",
-    "khoa_luc": "2026-12-03T09:46:24.245133+00:00"
+    "khoa_luc": "2026-12-03T10:28:33.238698+00:00"
   },
   "ket_qua_ab": [
     {
@@ -109,8 +109,8 @@
       "fp_nguoi_moi_khung_toi": 9.142857142857142,
       "so_nguoi_toi": 847,
       "so_phien_co_nguoi_toi": 10,
-      "train_key": "736e39ee63645495babfe078fce36ed200e7499912c3bee666bdc98b3b8ff31f",
-      "checkpoint_sha": "f72abce31b82714e2c9304ecf15a8068d0fbc82226e95f644967d3a75e9699ed"
+      "train_key": "4edc39f8d78ccba42bc0ab63b474431b8426b1e9966c66a0d606362ce2cd6d2e",
+      "checkpoint_sha": "0640dd064f69f66c1f2519be582fc942cc84745381e460fe4e48c7215649e719"
     },
     {
       "mo_hinh": "B · D19-v2",
@@ -144,8 +144,8 @@
       "fp_nguoi_moi_khung_toi": 9.095238095238095,
       "so_nguoi_toi": 847,
       "so_phien_co_nguoi_toi": 10,
-      "train_key": "336a6c6df654a79c6379a49ed77fcfcd43a3ce1d63d84096d4155d46316977e2",
-      "checkpoint_sha": "5dcdf0f64ffb67e7e70b36016f69957c75ff04d8fd7349a28a1d9a5ba0da75d7"
+      "train_key": "6a8a2ef7c6a26ff2b7e7a119726e5722dbf3115537c476774ad8fe9fe5b2d126",
+      "checkpoint_sha": "04f29005075af6bd5096b91c46f80d6e64dc1f152681d844c41a0abdd0cde891"
     },
     {
       "mo_hinh": "C · v1 + đêm giả",
@@ -221,11 +221,11 @@
       "viec": "train",
       "ten": "M0_nhom_truoc",
       "key": "39eeb59ca37929730629e110ea0a83b174f15706b77a560556bf414e78de12c9",
-      "bat_dau": "2026-12-03T09:42:09.010609+00:00",
+      "bat_dau": "2026-12-03T10:24:11.833430+00:00",
       "epochs": 15,
       "du_lieu_sha": "a84e557f89f8800845ba2a8b5c80888290a83f10aa28dd1fa0252fafd4943bef",
       "giao_thuc_sha": "c4743d8168bce4dd0cb381c49c3e1960a65ce24559895ab4230f8218b8669d1e",
-      "checkpoint_sha": "afb6e75036bced239ba5a23e217a5a78bcd3fd29791e52dd095a99b02fa68ff4",
+      "checkpoint_sha": "e85fbff664527bf43d9b55717c4255fdac6546302483cd46494dae8bb2eb9639",
       "dung_lai": false
     },
     {
@@ -336,23 +336,23 @@
     {
       "viec": "train",
       "ten": "A_D19-v1",
-      "key": "736e39ee63645495babfe078fce36ed200e7499912c3bee666bdc98b3b8ff31f",
-      "bat_dau": "2026-12-03T09:46:25.050984+00:00",
+      "key": "4edc39f8d78ccba42bc0ab63b474431b8426b1e9966c66a0d606362ce2cd6d2e",
+      "bat_dau": "2026-12-03T10:28:34.292283+00:00",
       "epochs": 15,
       "du_lieu_sha": "a9baae2bc729e96fc06e79a40992f2416925bdff9dcfc2b46f3602c366bcee8d",
-      "giao_thuc_sha": "6893112f9160bdd1850ecc2049a0e4f90760f4377701b57449206b6fcc021f43",
-      "checkpoint_sha": "f72abce31b82714e2c9304ecf15a8068d0fbc82226e95f644967d3a75e9699ed",
+      "giao_thuc_sha": "28102d097c214a859b9157c3f5b271cb2ef8132c671c681a560ba74e3185df66",
+      "checkpoint_sha": "0640dd064f69f66c1f2519be582fc942cc84745381e460fe4e48c7215649e719",
       "dung_lai": false
     },
     {
       "viec": "train",
       "ten": "B_D19-v2",
-      "key": "336a6c6df654a79c6379a49ed77fcfcd43a3ce1d63d84096d4155d46316977e2",
-      "bat_dau": "2026-12-03T09:48:54.750599+00:00",
+      "key": "6a8a2ef7c6a26ff2b7e7a119726e5722dbf3115537c476774ad8fe9fe5b2d126",
+      "bat_dau": "2026-12-03T10:31:06.907185+00:00",
       "epochs": 15,
       "du_lieu_sha": "799bfd6b03fc0a64ee52464651ef54e2aefdeb17d65716084ef2168ab9a209ce",
-      "giao_thuc_sha": "6893112f9160bdd1850ecc2049a0e4f90760f4377701b57449206b6fcc021f43",
-      "checkpoint_sha": "5dcdf0f64ffb67e7e70b36016f69957c75ff04d8fd7349a28a1d9a5ba0da75d7",
+      "giao_thuc_sha": "28102d097c214a859b9157c3f5b271cb2ef8132c671c681a560ba74e3185df66",
+      "checkpoint_sha": "04f29005075af6bd5096b91c46f80d6e64dc1f152681d844c41a0abdd0cde891",
       "dung_lai": false
     },
     {
@@ -424,26 +424,26 @@
     {
       "viec": "train",
       "ten": "C_D19-v1-dem-gia",
-      "key": "d4cecc0eb88727ed49accf8a458f9d8f80b23a85f06d1f18b9e4f10ea49f42be",
-      "bat_dau": "2026-12-03T09:52:10.446661+00:00",
+      "key": "0640e6392c05c815e2aad65825e5500e4ba250cf59383fb9c2bce8db8977f09f",
+      "bat_dau": "2026-12-03T10:34:26.880511+00:00",
       "epochs": 15,
       "du_lieu_sha": "e66623b72247d55e47d73ad6f3ebc9a1b15e8d151e399ab4e17254fe43cd9973",
-      "giao_thuc_sha": "6893112f9160bdd1850ecc2049a0e4f90760f4377701b57449206b6fcc021f43",
-      "checkpoint_sha": "8eff7498166e17159c4cef363a734f0cfac7d2ace6664b32ef13bba2a7be3bda",
+      "giao_thuc_sha": "28102d097c214a859b9157c3f5b271cb2ef8132c671c681a560ba74e3185df66",
+      "checkpoint_sha": "c40916b15fcf11aaefdf043cdba2aa8bcb3460b0d53183337d2f3ceb4f303bed",
       "dung_lai": false
     }
   ],
   "answers": {
-    "Q1": "Báo cáo 'ban đêm bỏ sót người' không được số liệu của lần này ủng hộ trực tiếp. Cùng M0 trên test niêm phong: mAP50 val thô 0.305, test tất cả 0.306, test sáng 0.305, test tối 0.303; recall người sáng 0.190 nhưng recall người tối lại 0.246 (lát tối có 42 khung, 847 người, 10 phiên có người). Bảng 'số khung tối theo phiên' cho thấy tối dồn vào vài phiên: P9953 có 14 khung, P9948 có 8, P0117 có 5, bảy phiên còn lại mỗi phiên 1–4 khung — mẫu không dàn đều. Ba yếu tố làm kết luận chưa chắc: (i) chỉ 10 phiên nên bootstrap theo phiên có khoảng rộng; (ii) nhãn lô L07 thiếu người — 1.212 dự đoán người chưa khớp mỗi khung, cao nhất, trên 2 phiên tối; (iii) mAP50 trung bình qua ba lớp che lỗi riêng một lát cắt. Giả thuyết 'thiếu nhãn đêm' có bằng chứng ủng hộ từ bảng dự đoán chưa khớp; giả thuyết 'lệch miền sáng/tối' chưa đủ bằng chứng vì ảnh lam_toi không có đèn đường. Phép kiểm xác nhận: so recall người lát tối giữa A và B trên cùng test và đọc khoảng tin cậy bootstrap theo phiên.",
+    "Q1": "Báo cáo 'ban đêm bỏ sót người' không được số liệu của lần này ủng hộ trực tiếp. Cùng M0 trên test niêm phong: mAP50 val thô 0.305, test tất cả 0.306, test sáng 0.305, test tối 0.303; recall người sáng 0.190 nhưng recall người tối lại 0.246 (lát tối có 42 khung, 847 người, 10 phiên có người). Bảng 'số khung tối theo phiên' cho thấy tối dồn vào vài phiên: P9953 có 14 khung, P9948 có 8, P0117 có 5, bảy phiên còn lại mỗi phiên 1–4 khung — mẫu không dàn đều. Ba yếu tố làm kết luận chưa chắc: (i) chỉ 10 phiên nên bootstrap theo phiên có khoảng rộng; (ii) nhãn lô L07 có dấu hiệu bỏ sót — 1.212 dự đoán chưa khớp mỗi khung (tính cả ba lớp), cao nhất trong tám lô, và là lô duy nhất có phiên tối (2 phiên); (iii) mAP50 trung bình qua ba lớp che lỗi riêng một lát cắt. Xét từng giả thuyết. Thiếu ảnh tối: khung tối chỉ chiếm 3.4% train thô (22 khung) so với 17.9% ở test, nên dữ liệu train đúng là thiếu đêm, nhưng chưa đủ bằng chứng rằng điều đó làm giảm điểm vì mAP50 tối 0.303 gần bằng sáng 0.305; kiểm bằng cách thêm khung tối có nhãn rồi so A với B trên cùng test. Nhãn thiếu nhất quán: được ủng hộ bởi con số 1.212 của L07; kiểm bằng cách mở ảnh L07 và đếm người bị sót. Chỉ số che lỗi: được ủng hộ vì mAP50 sáng/tối gần như bằng nhau trong khi recall người lệch 0.190 và 0.246; kiểm bằng recall người theo lát kèm khoảng tin cậy bootstrap theo phiên.",
     "Q2": "(a) Hai bản nén lại nằm dưới tên phiên PX001 và PX002. phien_chong chỉ so sánh chuỗi 'phien' trong bảng: bản nhập lại được đặt tên phiên khác nên dù cùng một lần quay, nó không tạo ra cặp train/val nào mang cùng mã phiên. dHash so sánh nội dung ảnh (gradient ngang trên ảnh xám 9×8) nên vẫn thấy hai ảnh gần như nhau dù tên phiên và byte JPEG khác nhau. (b) Cả SHA-256 lẫn dHash đều lọt trường hợp cùng một cảnh nhưng chụp ở thời điểm khác: xe đã di chuyển, người thay đổi tư thế hoặc khung bị crop/xoay — nội dung ngữ nghĩa trùng phiên nhưng mỗi pixel và mỗi bit dHash đều đổi.",
     "Q3": "Lần này val thô 0.305 và test toàn bộ 0.306 gần như bằng nhau, nên không có bằng chứng rò rỉ làm val thô cao hơn. Hai yếu tố có thể che chênh lệch: (1) val thô chia theo khung bị rò rỉ nhưng dùng nhãn thô có lỗi L03/L05/L07 nên điểm bị kéo xuống, triệt tiêu lợi ích của rò rỉ; (2) thành phần sáng/tối và phân bố lớp giữa val thô và test khác nhau — test có 42/234 khung tối (17.9%) thuộc 10 phiên — mà mAP50 là trung bình qua ba lớp. Đo riêng ảnh hưởng của rò rỉ: giữ nguyên test niêm phong, huấn luyện hai mô hình cùng cấu hình và cùng nhãn thô, chỉ đổi cách chia — ngẫu nhiên theo khung so với theo phiên (phân tầng sáng/tối, seed 0) — rồi so khoảng cách val–test của hai mô hình; hiệu hai khoảng cách là ước lượng phần do rò rỉ.",
     "Q4": "Lỗi của L03 không bị kiem_hinh_hoc bắt: lớp 0 ('nguoi') nằm trong LOP và toạ độ hộp hợp lệ, nên hàm chỉ kiểm được hình học chứ không biết đó là xe hai bánh bị gán nhầm. Lỗi của L07 cũng không bị bắt: người bị bỏ sót nghĩa là không hề có hộp để xét — không có toạ độ, không có lớp để kiểm tra. Hai lỗi này là lỗi ngữ nghĩa, không phải lỗi hình học. Đúng như câu trong bài giảng: IoU (và mọi thống kê hộp) chỉ đo mức chồng của hai hộp đã có; một hộp chưa từng được vẽ sẽ không xuất hiện trong tử số cũng như mẫu số, nên trung bình IoU có thể cao dù hệ thống bỏ sót cả người trong ảnh tối. Muốn bắt lỗi kiểu L07 phải dùng tín hiệu khác (dự đoán của M0 chưa khớp nhãn, kiểm ảnh trực tiếp, recall theo lát) thay vì chỉ dùng IoU.",
-    "Q5": "Tôi chọn cach_ly cho L07 (33 khung, 2 phiên tối trong bản đã bỏ trùng). So bằng số: phương án gán lại tốn 33/60 suất và giữ được 2 phiên đêm thật trong train, nhưng chỉ còn 27 suất cho pool; phương án cách ly mất 33 khung và 2 phiên tối, đổi lấy đủ 60 suất cho pool — chính sách K dùng 60 khung đó phủ 19 phiên, trong đó 8 phiên tối và 22 khung thuộc phiên tối. Tôi chọn đánh đổi thứ hai vì A/B chỉ khác dữ liệu train, nên cần một lượng pool đủ lớn để phép so sánh có ý nghĩa. Giữ nguyên L07 tệ hơn cách ly vì nhãn bỏ sót người (1.212 dự đoán chưa khớp mỗi khung) dạy mô hình coi người đêm là nền — lỗi này lại bị mAP50 trung bình che đậy. Cách ly không dạy đúng nhưng ít nhất không dạy sai.",
-    "Q6": "(a) Hai ảnh tối thật được hiển thị ở cuối Phần 4 là T0012 (độ sáng 47.5, phiên P9953) và T0018 (37.2, cùng phiên P9953): tối nhưng vẫn có vùng sáng cục bộ từ đèn đường/đèn pha và tương phản cao. Ảnh lam_toi làm từ khung sáng K0001 (129.9) xuống 32.7 — tối hơn cả hai ảnh thật — nhưng là tối đều theo gamma, ám xanh và nhiễu Gauss, không có đèn đường, đèn pha, bóng đổ hay vùng chói cục bộ. Dù ảnh gốc K0001 có 5 người, mô hình học trên kiểu tối đồng nhất này dễ quá khớp nền tối và vẫn yếu khi gặp vùng sáng chói cạnh vùng tối như ảnh đêm thật. Kết quả C (v1 + đêm giả) có recall người tối 0.285 và mAP50 tối 0.276, thấp hơn A (0.288 và 0.281) — trong lần đo này đêm giả không thay được đêm thật. (b) Lật ngang làm sai nghĩa nhãn với bài toán có hướng hoặc chữ: biển báo rẽ trái/phải, mũi tên chỉ chiều, văn bản trên xe hay tư thế/chuyển động có chiều (người quay đầu, tay cầm vật). Toạ độ hộp lật đúng nhưng nhãn ngữ nghĩa ('rẽ trái') không đổi thành 'rẽ phải', nên augmentation tạo ra cặp ảnh–nhãn mâu thuẫn.",
-    "Q7": "(a) Chính sách H chỉ xét khung có bat_dinh nên bỏ sót 35 khung pool không có đề xuất người (40 trong 96 khung của phiên tối); K đưa 5 khung đó vào danh sách gửi. Khi xem nhãn gán lại: 3/5 khung đó có người (5 người tổng) — M0 bỏ sót người đúng ở nhóm mà H loại. H phủ 15 phiên với 5 phiên tối, K phủ 19 phiên với 8 phiên tối và trần 4 khung mỗi phiên. (b) Tỉ lệ lỗi đo trên khung ta chủ động chọn bị thiên lệch vì tín hiệu chọn (không đề xuất người, bất định cao) tương quan trực tiếp với lỗi; đây không phải mẫu ngẫu nhiên của hiện trường. Ước tỉ lệ lỗi thực cần lấy mẫu ngẫu nhiên hoặc trọng số hóa theo xác suất chọn.",
-    "Q8": "Trước khi train A/B tôi đã khóa TIEU_CHI_DAT = {'recall_nguoi_toi_tang_it_nhat': 0.02, 'mAP50_giam_toi_da': 0.01} trong GIAO_THUC. Trên cùng test niêm phong: recall người lát tối của A là 0.288 (847 người, 10 phiên có người), của B là 0.270 (847 người, 10 phiên có người) — chênh -0.018, chưa đạt ngưỡng tăng ít nhất 0.02. Khoảng tin cậy 95% bootstrap theo phiên: A [0.16, 0.40], B [0.15, 0.36]; nếu hai khoảng chồng nhau thì chênh lệch point estimate chưa đủ để khẳng định. mAP50 toàn tập A 0.291 so với B 0.299 — giảm -0.008, đạt ngưỡng bảo vệ 'giảm tối đa 0.01'. Kết luận: B chưa đạt ít nhất một ngưỡng đã khóa; lát tối chỉ có 42 khung nhưng 10 phiên có người nên khoảng tin cậy rộng — không nên suy rộng sang mọi đêm. Lần đo sau nên bổ sung phiên tối có đèn đường/đèn pha và phiên tối có người ở nhiều góc nhìn khác nhau, để tăng số phiên độc lập thay vì chỉ tăng khung trong vài phiên hiện có.",
+    "Q5": "Tôi chọn cach_ly cho L07 (33 khung, trong đó 2 phiên tối P0107 có 6 khung và P0047 có 3 khung; 24 khung còn lại thuộc P9981, phiên có trung vị độ sáng trên 70). So bằng số: phương án gán lại tốn 33/60 suất và giữ được 2 phiên tối, nhưng chỉ P0107 nằm ở train còn P0047 nằm ở val, và chỉ còn 27 suất cho pool; phương án cách ly mất 33 khung và cả 2 phiên tối, nên train và val của v1 không còn phiên tối nào, đổi lấy đủ 60 suất cho pool — chính sách K dùng 60 khung đó phủ 19 phiên, trong đó 8 phiên tối và 22 khung thuộc phiên tối. Tôi chọn đánh đổi thứ hai vì A/B chỉ khác dữ liệu train, nên cần một lượng pool đủ lớn để phép so sánh có ý nghĩa. Giữ nguyên L07 tệ hơn cách ly vì nhãn bỏ sót người (1.212 dự đoán chưa khớp mỗi khung) dạy mô hình coi người đêm là nền — lỗi này lại bị mAP50 trung bình che đậy. Cách ly không dạy đúng nhưng ít nhất không dạy sai.",
+    "Q6": "(a) Hai ảnh tối thật được hiển thị ở cuối Phần 4 là T0012 (độ sáng 47.5, phiên P9953) và T0018 (37.2, cùng phiên P9953): tối nhưng vẫn có vùng sáng cục bộ từ đèn đường/đèn pha và tương phản cao. Ảnh lam_toi làm từ khung sáng K0001 (129.9) xuống 32.7 — tối hơn cả hai ảnh thật — nhưng là tối đều theo gamma, ám xanh và nhiễu Gauss, không có đèn đường, đèn pha, bóng đổ hay vùng chói cục bộ. Dù ảnh gốc K0001 có 5 người, mô hình học trên kiểu tối đồng nhất này dễ quá khớp nền tối và vẫn yếu khi gặp vùng sáng chói cạnh vùng tối như ảnh đêm thật. Kết quả C (v1 + đêm giả) có recall người tối 0.285 và mAP50 tối 0.276, xấp xỉ hoặc thấp hơn A (0.288 và 0.281), nên đêm giả chưa cho thấy lợi ích. So với B (đêm thật, 0.270 và 0.298), C cao hơn ở recall người tối nhưng thấp hơn ở mAP50 tối: hai chỉ số trái chiều, chỉ một seed và 10 phiên, nên chưa đủ bằng chứng để nói đêm giả thay được hay không thay được đêm thật. (b) Lật ngang làm sai nghĩa nhãn với bài toán có hướng hoặc chữ: biển báo rẽ trái/phải, mũi tên chỉ chiều, văn bản trên xe hay tư thế/chuyển động có chiều (người quay đầu, tay cầm vật). Toạ độ hộp lật đúng nhưng nhãn ngữ nghĩa ('rẽ trái') không đổi thành 'rẽ phải', nên augmentation tạo ra cặp ảnh–nhãn mâu thuẫn.",
+    "Q7": "(a) Chính sách H chỉ xét khung có bat_dinh nên bỏ sót toàn bộ 75/269 khung pool mà M0 không đề xuất người (35/173 khung của phiên sáng và 40/96 khung của phiên tối); K đưa 5 khung loại này vào danh sách gửi. Khi xem nhãn gán mới: 3/5 khung đó có người (5 người tổng) — M0 bỏ sót người đúng ở nhóm mà H loại. H phủ 15 phiên với 5 phiên tối, K phủ 19 phiên với 8 phiên tối và trần 4 khung mỗi phiên. (b) Tỉ lệ lỗi đo trên khung ta chủ động chọn bị thiên lệch vì tín hiệu chọn (không đề xuất người, bất định cao) tương quan trực tiếp với lỗi; đây không phải mẫu ngẫu nhiên của hiện trường. Ước tỉ lệ lỗi thực cần lấy mẫu ngẫu nhiên hoặc trọng số hóa theo xác suất chọn.",
+    "Q8": "Trước khi train A/B tôi đã khóa TIEU_CHI_DAT = {'recall_nguoi_toi_tang_it_nhat': 0.02, 'mAP50_giam_toi_da': 0.01} trong GIAO_THUC. Trên cùng test niêm phong: recall người lát tối của A là 0.288 (847 người, 10 phiên có người), của B là 0.270 (847 người, 10 phiên có người) — chênh -0.018, chưa đạt ngưỡng tăng ít nhất 0.02. Khoảng tin cậy 95% bootstrap theo phiên: A [0.16, 0.40], B [0.15, 0.36]; hai khoảng chồng nhau gần hết, nên cũng chưa đủ để khẳng định B thật sự kém A. mAP50 toàn tập A 0.291 so với B 0.299 — tăng 0.008, đạt ngưỡng bảo vệ 'giảm tối đa 0.01'. Kết luận: B chưa đạt, vì tiêu chí chính là recall người lát tối không đạt dù tiêu chí bảo vệ mAP50 đạt. Một lý do có thể là 60 suất chỉ mang về 16 khung có độ sáng dưới 70, với tổng cộng 147 người. Lát tối chỉ có 42 khung từ 10 phiên có người nên khoảng tin cậy rộng — không nên suy rộng sang mọi đêm. Lần đo sau nên bổ sung phiên tối có đèn đường/đèn pha và phiên tối có người ở nhiều góc nhìn khác nhau, để tăng số phiên độc lập thay vì chỉ tăng khung trong vài phiên hiện có.",
     "Q9": "M0 được train trên bản chia theo khung có rò rỉ và nhãn thô, còn A được train sau khi bỏ bản trùng, chia lại theo phiên và xử lý lỗi nhãn — M0 → A thay đổi đồng thời cách chia, nhãn và dữ liệu train, nên không thể quy kết chênh lệch cho 'sửa dữ liệu'. Phép so sánh công bằng trong bảng là A vs B: cùng giao thức đã khóa, cùng test niêm phong, cùng epoch/imgsz, A và B chỉ khác dữ liệu train (v1 so với v2 thêm 60 khung pool đã gán nhãn). Phép này trả lời đúng câu hỏi: với cùng mô hình và cùng test, dữ liệu mới có cải thiện recall người lát tối hay không và cái giá trên mAP50 là bao nhiêu.",
-    "Q10": "Chúng tôi sẽ chỉ nói dữ liệu mới tốt hơn khi, trên đúng test niêm phong TEST_SHA đã lock trong GIAO_THUC, lát cắt do_sang < 70 (lat_cat_sha khớp) cho recall người lát tối của B cao hơn A ít nhất 0.02 và mAP50 toàn tập không giảm quá 0.01, đồng thời khoảng tin cậy 95% bootstrap theo 10 phiên tối có người trong bảng 6D không cắt ngang kết luận đó và manifest dựng lại từ đĩa khớp băm. Nếu thiếu một điều kiện, chúng tôi nói 'chưa đủ bằng chứng' chứ không nói dữ liệu mới tốt hơn."
+    "Q10": "Chúng tôi sẽ chỉ nói dữ liệu mới tốt hơn khi, trên đúng test niêm phong TEST_SHA đã lock trong GIAO_THUC, lát cắt do_sang < 70 (lat_cat_sha khớp) cho recall người lát tối của B cao hơn A ít nhất 0.02 và mAP50 toàn tập không giảm quá 0.01, đồng thời khoảng tin cậy 95% của hiệu recall B − A (bootstrap cùng các phiên cho cả hai mô hình, trên 10 phiên tối có người) nằm hoàn toàn trên 0 và manifest dựng lại từ đĩa khớp băm. Nếu thiếu một điều kiện, chúng tôi nói 'chưa đủ bằng chứng' chứ không nói dữ liệu mới tốt hơn."
   },
   "env": {
     "device": "0",
