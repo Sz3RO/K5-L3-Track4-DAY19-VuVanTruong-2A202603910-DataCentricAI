@@ -9,7 +9,7 @@
   },
   "don_vi_chia": "phien",
   "test_sha": "85e9b4cdf96ce75e9e0e6f5239948e64212eb5ab91a491a5a683ef5fd8235e60",
-  "giao_thuc_sha": "a64e52a1530fd1d75d30459def623594e71a319025526f30e74becb6817da2cf",
+  "giao_thuc_sha": "6893112f9160bdd1850ecc2049a0e4f90760f4377701b57449206b6fcc021f43",
   "so_khung": {
     "train": 602,
     "val": 151
@@ -24,12 +24,12 @@
       "viec": "train",
       "ten": "M0_nhom_truoc",
       "key": "39eeb59ca37929730629e110ea0a83b174f15706b77a560556bf414e78de12c9",
-      "bat_dau": "2026-12-03T08:45:06.429679+00:00",
+      "bat_dau": "2026-12-03T09:42:09.010609+00:00",
       "epochs": 15,
       "du_lieu_sha": "a84e557f89f8800845ba2a8b5c80888290a83f10aa28dd1fa0252fafd4943bef",
       "giao_thuc_sha": "c4743d8168bce4dd0cb381c49c3e1960a65ce24559895ab4230f8218b8669d1e",
-      "checkpoint_sha": "ca3e6c962559babea7e31b619867128d01482cbcb63064500f9520666daf02a8",
-      "dung_lai": true
+      "checkpoint_sha": "afb6e75036bced239ba5a23e217a5a78bcd3fd29791e52dd095a99b02fa68ff4",
+      "dung_lai": false
     },
     {
       "viec": "bo_ban_sao",
@@ -139,24 +139,24 @@
     {
       "viec": "train",
       "ten": "A_D19-v1",
-      "key": "60671ed8992c4be457fea4300d6330fd04ed4cb30124b639360a51b12b1cf49e",
-      "bat_dau": "2026-12-03T08:49:18.006155+00:00",
+      "key": "736e39ee63645495babfe078fce36ed200e7499912c3bee666bdc98b3b8ff31f",
+      "bat_dau": "2026-12-03T09:46:25.050984+00:00",
       "epochs": 15,
       "du_lieu_sha": "a9baae2bc729e96fc06e79a40992f2416925bdff9dcfc2b46f3602c366bcee8d",
-      "giao_thuc_sha": "a64e52a1530fd1d75d30459def623594e71a319025526f30e74becb6817da2cf",
-      "checkpoint_sha": "7446279caa341580b1426f13d5155f286d69488d5e6175b88408cf0ad45a9e55",
-      "dung_lai": true
+      "giao_thuc_sha": "6893112f9160bdd1850ecc2049a0e4f90760f4377701b57449206b6fcc021f43",
+      "checkpoint_sha": "f72abce31b82714e2c9304ecf15a8068d0fbc82226e95f644967d3a75e9699ed",
+      "dung_lai": false
     },
     {
       "viec": "train",
       "ten": "B_D19-v2",
-      "key": "7b0584ba519fbdfd2f6b4de137f102a8680c3ae03fad53833d248b1d342bda97",
-      "bat_dau": "2026-12-03T08:51:44.300871+00:00",
+      "key": "336a6c6df654a79c6379a49ed77fcfcd43a3ce1d63d84096d4155d46316977e2",
+      "bat_dau": "2026-12-03T09:48:54.750599+00:00",
       "epochs": 15,
       "du_lieu_sha": "799bfd6b03fc0a64ee52464651ef54e2aefdeb17d65716084ef2168ab9a209ce",
-      "giao_thuc_sha": "a64e52a1530fd1d75d30459def623594e71a319025526f30e74becb6817da2cf",
-      "checkpoint_sha": "2a91f52205fdbfafe470407a63c06b5924e4c5f101f42df209f6a14ba68d2b22",
-      "dung_lai": true
+      "giao_thuc_sha": "6893112f9160bdd1850ecc2049a0e4f90760f4377701b57449206b6fcc021f43",
+      "checkpoint_sha": "5dcdf0f64ffb67e7e70b36016f69957c75ff04d8fd7349a28a1d9a5ba0da75d7",
+      "dung_lai": false
     }
   ],
   "bien_ban": [
